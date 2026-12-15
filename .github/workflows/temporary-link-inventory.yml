@@ -18,6 +18,7 @@ jobs:
           selected = ["founder-os","founder-os-adoption-kit","founder-outreach-tracker","founder-visibility-os","founder-hiring-talent-pipeline-os","founder-retention-expansion-os","founder-product-feedback-roadmap-os","founder-led-sales-call-os","founder-weekly-operating-review-agent","startup-metrics-playbook","ai-gtm-command-center","payments-monitoring-fraud-detection","collections-strategy-engine","debt-payoff-strategy-simulator","private-markets-form-d-analytics","india-qcomm-market-analysis","Indian_AI_RF_EW_Competitive_Intelligence_Brief","rice-carbon-ops"]
           retained = ["revops-infrastructure-playbook","founder-os-revenue-engine","payments-business-management","founder-ai-workflow-roi-os","operations-kpi-automation","thoroughloop","founder-customer-onboarding-os","fintech-transaction-analytics-monitoring-system","edtech-saas-financial-model","dorje-teas-d2c-revenue-growth-os","d2c-pricing-strategy-decision-framework","board-pack-investor-update-agent"]
           pattern = re.compile(re.escape(owner) + r'/(' + '|'.join(map(re.escape, sorted(selected, key=len, reverse=True))) + r')(?=[^A-Za-z0-9_-]|$)', re.I)
+          total_matches = 0
           for name in retained:
               with tempfile.TemporaryDirectory() as tmp:
                   subprocess.run(["git", "clone", "--quiet", "--depth=1", "https://github.com/"+owner+"/"+name+".git", tmp], check=True)
@@ -33,4 +34,8 @@ jobs:
                           matches = sorted(set(m.group(1) for m in pattern.finditer(line)))
                           if matches:
                               print("MATCH", name, p, i, ",".join(matches), flush=True)
+                              total_matches += 1
+          print("REMAINING_MATCHES", total_matches, flush=True)
+          if total_matches:
+              raise SystemExit("Public direct links remain")
           PY
