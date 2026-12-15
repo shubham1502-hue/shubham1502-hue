@@ -6,6 +6,6 @@ Suggested headline: Founder's Office, Sales & Growth at Osfin.ai | Enterprise Sa
 
 Describe current exposure to enterprise fintech and commercial execution without implying established domain mastery or revenue ownership. Retain the specific CRM and integration contributions from STEMpedia and Datavio. Use independent projects as supporting evidence, not as employer achievements.
 
-Quantified achievements should appear only after the underlying measurement, attribution and publication authorization are established. Founder OS and ThoroughLoop are independent initiatives; describe their actual scope and maturity rather than implying customers or adoption.
+Quantified achievements should appear only after the underlying measurement, attribution and publication authorization are established. ThoroughLoop is an independent product experiment; describe its actual scope and maturity rather than implying customers or adoption.
 
 Use the [portfolio index](portfolio-index.md) to select relevant work. This document is guidance only and does not represent edits to LinkedIn.
