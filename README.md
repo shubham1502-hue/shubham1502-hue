@@ -29,11 +29,11 @@ Worked on the Zoho Bigin to Zoho CRM migration, pipeline stage design, lead rout
 | [Founder OS Revenue Engine](https://github.com/shubham1502-hue/founder-os-revenue-engine) | Funnel economics and independent revenue scenarios | Synthetic analytical case |
 | [ThoroughLoop](https://github.com/shubham1502-hue/thoroughloop) | Product discovery and independent experimentation | Rule-based prototype |
 
-Further work: [Customer Onboarding OS](https://github.com/shubham1502-hue/founder-customer-onboarding-os), including a [fictional order-to-ERP acceptance case](https://github.com/shubham1502-hue/founder-customer-onboarding-os/blob/main/docs/order-to-erp-acceptance-case.md) on mapping, exceptions and go-live evidence; [Fintech Transaction Analytics](https://github.com/shubham1502-hue/fintech-transaction-analytics-monitoring-system), and the [portfolio index](docs/portfolio-index.md) covering commercial modeling, public-source research and other independent work.
+Further work: [Customer Onboarding OS](https://github.com/shubham1502-hue/founder-customer-onboarding-os), including a [fictional order-to-ERP acceptance case](https://github.com/shubham1502-hue/founder-customer-onboarding-os/blob/main/docs/order-to-erp-acceptance-case.md) on mapping, exceptions and go-live evidence; [Fintech Transaction Analytics](https://github.com/shubham1502-hue/fintech-transaction-analytics-monitoring-system), and the [portfolio index](docs/portfolio-index.md) for a focused selection of commercial, financial and operational case studies.
 
-## Independent initiatives
+## Independent product experiment
 
-[Founder OS](https://github.com/shubham1502-hue/founder-os) is a library of operating templates, sample workflows and decision documents for early-stage teams. [ThoroughLoop](https://thoroughloop.vercel.app) explores a narrower problem: turning scattered founder notes into a diagnosis, action and review decision. It is a prototype, not evidence of market adoption.
+[ThoroughLoop](https://thoroughloop.vercel.app) explores turning scattered founder notes into a diagnosis, action and review decision. It is a prototype, not evidence of market adoption.
 
 ## Tools and evidence
 
